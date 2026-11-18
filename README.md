@@ -1,3 +1,5 @@
+# This repository and code has been moved [Into ForeFire main repo](https://github.com/forefireAPI/forefire)
+
 # Wildfire ROS Models Library
 
 ![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
